@@ -133,7 +133,14 @@
           <div class="carousel-dots"></div>
         </div>
         <h3>About:</h3>
-        <p></p>
+        <p>Display V is a second Game Bar widget, built as a companion to Audio V and matching its design. It puts the display settings I
+          actually change into one compact panel: HDR, Auto HDR, resolution, refresh rate, scale, and projection mode, plus an SDR brightness slider
+          for when HDR is on. Above you can see Display V (left) next to the default Windows display settings (right). The widget fits everything in one
+          small window with no scrolling or digging through menus. An "All Displays" toggle decides whether HDR gets turned on for every
+          display or just the main one. The gear in the title bar lets you hide any controls you don't use, and the widget resizes to fit.
+          <br><br>Some of these settings, like scale and SDR brightness, have no public Windows API. The widget gets around this with a small helper
+          program that uses the same undocumented calls the Settings app does. This project was built with Claude, using what I learned
+          from Audio V.</p>
         <h3>Link:</h3>
         <p><a href="https://github.com/VolkerA4/DisplayV">https://github.com/VolkerA4/DisplayV</a></p>
       </article>
@@ -150,7 +157,13 @@
           <div class="carousel-dots"></div>
         </div>
         <h3>About:</h3>
-        <p></p>
+        <p>Tonemapping Plugin V is an Unreal Engine 5 plugin that adds new tonemappers to the engine: AgX, Reinhard, and Linear (no tonemapping), alongside
+          the default ACES. It also includes a custom AgX look of my own, called "Volker". You pick the tonemapper in Project Settings, and the change shows up
+          in the viewport after a shader recompile, with no editor restart. The second image compares the same scene at different times of day. From top to
+          bottom the rows are ACES, Linear, and AgX Volker.
+          <br><br>The tricky part is that Unreal doesn't let a plugin replace the engine's tonemapping shader. So the plugin adds a thin layer over the engine's file
+          system at startup, and when the engine asks for that shader file it gets the plugin's version instead. The engine's own files are never
+          modified, which means the plugin is easy to install and remove. I designed the approach in conversation with Claude and built it with its help.</p>
         <h3>Link:</h3>
         <p><a href="https://github.com/VolkerA4/UETonemappingPlugin">https://github.com/VolkerA4/UETonemappingPlugin</a></p>
       </article>
