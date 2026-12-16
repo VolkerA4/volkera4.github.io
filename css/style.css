@@ -160,7 +160,8 @@ main { padding-block: clamp(2rem, 6vw, 4rem) clamp(3rem, 8vw, 6rem); }
 
 .carousel-track::-webkit-scrollbar { display: none; }
 
-.carousel-track img {
+.carousel-track img,
+.carousel-track video {
   flex: 0 0 100%;
   width: 100%;
   height: auto;

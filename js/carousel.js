@@ -5,8 +5,12 @@ document.querySelectorAll('.carousel').forEach((carousel) => {
   const next = carousel.querySelector('.carousel-next');
   const dots = carousel.querySelector('.carousel-dots');
 
+  const pauseVideos = (keep) => {
+    slides.forEach((s, i) => { if (i !== keep && s.tagName === 'VIDEO') s.pause(); });
+  };
   const go = (i) => {
     const n = Math.max(0, Math.min(slides.length - 1, i));
+    pauseVideos(n);
     track.scrollTo({ left: n * track.clientWidth });
   };
   const current = () => Math.round(track.scrollLeft / track.clientWidth);
@@ -25,6 +29,7 @@ document.querySelectorAll('.carousel').forEach((carousel) => {
     prev.disabled = c === 0;
     next.disabled = c === slides.length - 1;
     dotButtons.forEach((b, i) => b.setAttribute('aria-current', i === c));
+    pauseVideos(c);
   };
 
   prev.addEventListener('click', () => go(current() - 1));
